@@ -1,0 +1,1 @@
+Copied unmodified from Ubuntu 22.04's adwaita-icon-theme 41.0 (PNG sizes 16 to 48) and shared-mime-info 2.1 (the compiled database). Sources: https://archive.ubuntu.com/ubuntu/pool/main/a/adwaita-icon-theme/ and https://archive.ubuntu.com/ubuntu/pool/main/s/shared-mime-info/ . Licences are in this folder.

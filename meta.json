@@ -1,0 +1,20 @@
+{
+ "name": "gtk-data",
+ "version": "1.0",
+ "license": "LGPL-3.0-or-later or CC-BY-SA-3.0 (Adwaita icons), GPL-2.0-or-later (shared-mime-info)",
+ "homepage": "https://www.gtk.org",
+ "licenses": [
+  "LICENSE.adwaita",
+  "LICENSE.shared-mime-info",
+  "NOTICE.txt"
+ ],
+ "sources": [],
+ "desc": "What GTK 3 programs look for in share/: the Adwaita icon theme (PNG sizes 16 to 48, with the symbolic icons GTK draws arrows and buttons with) and the shared MIME database. tos-x puts it on XDG_DATA_DIRS.",
+ "file": "gtk-data-1.0.tpkg",
+ "size": 1346345,
+ "sha256": "04372799a82de17714519dea3981c2efd730c4cd96a5b12966894c46f17b5ff5",
+ "unpacked": 3597944,
+ "min_build": 657,
+ "depends": [],
+ "commands": {}
+}
